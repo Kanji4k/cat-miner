@@ -1,12 +1,12 @@
 plugins {
-	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id 'net.fabricmc.fabric-loom-remap' version '1.20-SNAPSHOT'
 }
 
-version = project.mod_version
-group = project.maven_group
+version = '1.0.0'
+group = 'com.lanvexplayz'
 
 base {
-	archivesName = project.archives_base_name
+	archivesName = 'catminer'
 }
 
 repositories {
@@ -17,9 +17,9 @@ repositories {
 }
 
 dependencies {
-	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	minecraft "com.mojang:minecraft:1.21.11"
 	mappings loom.officialMojangMappings()
-	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc:fabric-loader:0.20.1"
 
 	// Mod Menu is optional at runtime; only needed to compile the settings entrypoint.
 	modCompileOnly "com.terraformersmc:modmenu:17.0.0"
@@ -44,6 +44,6 @@ java {
 
 jar {
 	from("LICENSE") {
-		rename { "${it}_${project.archives_base_name}" }
+		rename { "${it}_catminer" }
 	}
 }
