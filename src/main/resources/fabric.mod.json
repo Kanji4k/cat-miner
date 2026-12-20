@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "catminer",
+  "version": "${version}",
+  "name": "Cat Miner",
+  "description": "Mine with ANY tool or item and become the punching cat. Settings in Mod Menu.",
+  "authors": ["Lanvexplayz"],
+  "license": "All Rights Reserved",
+  "icon": "assets/catminer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lanvexplayz.catminer.CatMinerClient"],
+    "modmenu": ["com.lanvexplayz.catminer.ModMenuIntegration"]
+  },
+  "mixins": ["catminer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
